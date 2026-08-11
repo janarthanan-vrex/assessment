@@ -1,0 +1,51 @@
+# Laravel
+/vendor
+/.idea
+/.vscode
+/.phpunit.result.cache
+/.env
+/.env.*
+/homestead.yaml
+/homestead.json
+/storage/*.key
+/public/storage
+/storage/app/public
+/storage/debugbar
+/storage/framework/cache/data
+/storage/framework/sessions
+/storage/framework/testing
+/storage/framework/views
+/storage/logs
+/node_modules
+/npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+**/npm-debug.log*
+**/yarn-debug.log*
+**/yarn-error.log*
+
+# Vite / React
+/frontend/node_modules
+/frontend/dist
+/frontend/.env.local
+/frontend/.env.*
+/frontend/npm-debug.log*
+/frontend/yarn-debug.log*
+/frontend/pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# JetBrains
+.idea
+
+# VS Code
+.vscode
+
+# Composer
+/vendor
+composer.lock
+
+# Logs
+*.log
