@@ -1,0 +1,3 @@
+Composer version 2.8.9 2025-05-13 14:01:37
+PHP version 8.3.14 (C:\wamp64\bin\php\php8.3.14\php.exe)
+Run the "diagnose" command to get more detailed diagnostics output.

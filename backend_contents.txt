@@ -1,0 +1,29 @@
+﻿
+Name               PSIsContainer
+----               -------------
+app                         True
+bootstrap                   True
+config                      True
+database                    True
+public                      True
+resources                   True
+routes                      True
+storage                     True
+tests                       True
+vendor                      True
+.editorconfig              False
+.env                       False
+.env.example               False
+.gitattributes             False
+.gitignore                 False
+artisan                    False
+composer.json              False
+composer.lock              False
+package.json               False
+phpunit.xml                False
+postcss.config.js          False
+README.md                  False
+tailwind.config.js         False
+vite.config.js             False
+
+

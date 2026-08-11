@@ -1,0 +1,6 @@
+
+                                                                               
+  No arguments expected for "vendor:publish" command, got "Laravel\Sanctum\Sa  
+  nctumServiceProvider\ --tag=laravel-sanctum ".                               
+                                                                               
+

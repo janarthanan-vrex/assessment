@@ -1,0 +1,9 @@
+│
+◇  Scaffolding project in d:\assessment1\frontend...
+│
+└  Done. Now run:
+
+  cd frontend
+  npm install
+  npm run dev
+
